@@ -1,0 +1,17 @@
+streamlit
+transformers
+torch
+pdfplumber
+python-docx
+requests
+python-pptx
+PyPDF2
+python-dotenv
+dotenv
+youtube-transcript-api
+
+sentencepiece
+pymupdf
+docx2txt
+scikit-learn
+tqdm
